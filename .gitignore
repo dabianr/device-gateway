@@ -1,0 +1,28 @@
+# 构建产物与 Nix 输出
+build/
+build-*/
+result
+result-*
+.direnv/
+
+# 编译中间产物
+*.o
+*.a
+*.so
+compile_commands.json
+
+# 调试/性能产物
+core
+core.*
+vgcore.*
+perf.data*
+
+# SQLite 数据库
+*.db
+*.db-wal
+*.db-shm
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
